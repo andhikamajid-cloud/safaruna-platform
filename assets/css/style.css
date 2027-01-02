@@ -104,3 +104,40 @@ body{background:#f5f1e8;color:#24352c}
  .partner-hero-content{padding:85px 28px}.partner-hero:after{inset:9px}
  .partner-contact{padding:48px 24px}.official-gallery figure{padding:5px}.official-gallery figure:after{inset:9px}
 }
+
+
+/* TRANSPARENT LUXURY BACKGROUND — cleaner editorial finish */
+body,
+.intro,
+.services,
+.packages,
+.unified-catalog,
+.mabruk,
+.mabruk-page {
+  background: transparent;
+}
+html {
+  background: #fffefa;
+}
+body {
+  background: transparent;
+}
+.intro {
+  border-bottom: 1px solid rgba(185,154,91,.28);
+}
+.services,
+.unified-catalog {
+  border-top: 1px solid rgba(185,154,91,.22);
+  border-bottom: 1px solid rgba(185,154,91,.22);
+}
+.catalog-toolbar {
+  background: rgba(255,255,255,.48);
+}
+.compare-panel {
+  background: rgba(233,225,209,.48);
+}
+@media(max-width:760px) {
+  .intro,.services,.packages,.unified-catalog,.mabruk,.mabruk-page {
+    background: transparent;
+  }
+}
